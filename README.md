@@ -18,12 +18,19 @@ Rather than relying on closed-ecosystem, drag-and-drop GUI tools (like Tableau o
 
 ---
 
-## 🚀 How to Run & Deploy the Project Locally
+## 🚀 Getting Started & Local Environment Setup
 
-Follow these steps to spin up the interactive web server on your local machine:
+To deploy the codebase, set up your local system variables, install the dependencies, and launch the interactive dashboard server on your machine, copy and paste this single command sequence into your terminal application:
 
-### 1. Clone the Repository
-Open your terminal and run:
 ```bash
-git clone [https://github.com/revanthbarik/data-analysis-customer.git](https://github.com/revanthbarik/data-analysis-customer.git)
-cd data-analysis-customer
+# Clone the repository and navigate into the project root directory
+git clone [https://github.com/revanthbarik/data-analysis-customer.git](https://github.com/revanthbarik/data-analysis-customer.git) && cd data-analysis-customer
+
+# Initialize a clean virtual environment and activate it on your shell
+python3 -m venv .venv && source .venv/bin/activate
+
+# Install all requisite data science modeling, UI framework, and styling dependencies
+pip install dash dash-bootstrap-components pandas numpy plotly
+
+# Spin up the local web-application server engine
+python app.py
